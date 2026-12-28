@@ -1,0 +1,33 @@
+# Amiibo files & cryptographic keys (NEVER commit)
+amiibo/
+*.bin
+*.nfc
+key_retail*
+locked-secret*
+unfixed-info*
+
+# Local runtime state & raw fetched data
+data/config.json
+data/amiibo_api_raw.json
+
+# Build & preview artifacts
+dist/
+build/
+__pycache__/
+*.pyc
+*.log
+preview_*.png
+zero_preview_*.png
+
+# Local device SSH helper scripts
+scripts/probe_*.py
+scripts/test_*.py
+scripts/deploy_*.py
+scripts/update_zero.py
+scripts/verify_*.py
+scripts/fix_*.py
+scripts/build_and_verify_st25r.py
+scripts/build_deb_remote.py
+scripts/bench_zero.py
+scripts/check_ps.py
+scripts/read_emu_log.py
