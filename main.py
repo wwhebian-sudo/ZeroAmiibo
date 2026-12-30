@@ -282,7 +282,7 @@ def _run_tk(state: AppState, scale: int = 3) -> None:
     from PIL import ImageTk
 
     root = tk.Tk()
-    root.title("CardputerZero Amiibo Emulator (320×170)")
+    root.title("ZeroAmiibo (320×170)")
     root.configure(bg="#0a0c10")
     root.resizable(False, False)
 
