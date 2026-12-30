@@ -3,7 +3,7 @@ from __future__ import annotations
 
 STRINGS: dict[str, dict[str, str]] = {
     "zh": {
-        "app_title": "Amiibo 模拟器",
+        "app_title": "ZeroAmiibo",
         "tab_local": "本地库",
         "tab_catalog": "全图鉴",
         "tab_fav": "收藏",
@@ -79,7 +79,7 @@ STRINGS: dict[str, dict[str, str]] = {
         "about_line4": "按 L 随时切换 中文 / English",
     },
     "en": {
-        "app_title": "Amiibo Emulator",
+        "app_title": "ZeroAmiibo",
         "tab_local": "Local",
         "tab_catalog": "Catalog",
         "tab_fav": "Favs",
