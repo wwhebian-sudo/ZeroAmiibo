@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# ZeroAmiibo
+
+Bilingual (ZH/EN) Amiibo NTAG215 emulator for **M5Stack CardputerZero** + **Cap CC1101 (ST25R3916)**.
+
+- **Hardware / Platform**: M5Stack CardputerZero (ARM64 Linux, 320×170) + Cap CC1101
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # CardputerZero Amiibo Emulator (中英文双语版)
 
 专为 **M5Stack CardputerZero**（树莓派 CM0 Linux 掌机，**320×170 ST7789v3 屏幕 + 46 键物理键盘**）打造的任天堂 Amiibo 图鉴浏览、本地文件管理与 NTAG215 模拟软件。
